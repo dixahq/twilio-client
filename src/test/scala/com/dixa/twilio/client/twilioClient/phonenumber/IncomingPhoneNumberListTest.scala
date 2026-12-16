@@ -127,7 +127,7 @@ final class IncomingPhoneNumberListTest extends TwilioClientTest {
   //format: off
   private def twilioResponse1 =
     s"""{
-      |  "first_page_uri": "/2010-04-01/Accounts/ACf6c9aa4f8756c258be45a6d2637cfa15/IncomingPhoneNumbers.json?PhoneNumber=%2B45&PageSize=$expectedPageSizeForStreams&Page=0",
+      |  "first_page_uri": "/2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx/IncomingPhoneNumbers.json?PhoneNumber=%2B45&PageSize=$expectedPageSizeForStreams&Page=0",
       |  "end": 1,
       |  "previous_page_uri": null,
       |  "incoming_phone_numbers": [
@@ -168,7 +168,7 @@ final class IncomingPhoneNumberListTest extends TwilioClientTest {
       |      "address_sid": "ADdcdaa0cc98f4706187c4dba5f37fc5e3",
       |      "identity_sid": null,
       |      "bundle_sid": null,
-      |      "uri": "/2010-04-01/Accounts/ACf6c9aa4f8756c258be45a6d2637cfa15/IncomingPhoneNumbers/PNf691901a0361ccfb5e4c11dc073a7274.json",
+      |      "uri": "/2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx/IncomingPhoneNumbers/PNf691901a0361ccfb5e4c11dc073a7274.json",
       |      "status": "in-use"
       |    },
       |    {
@@ -208,7 +208,7 @@ final class IncomingPhoneNumberListTest extends TwilioClientTest {
       |      "address_sid": "ADdcdaa0cc98f4706187c4dba5f37fc5e3",
       |      "identity_sid": null,
       |      "bundle_sid": null,
-      |      "uri": "/2010-04-01/Accounts/ACf6c9aa4f8756c258be45a6d2637cfa15/IncomingPhoneNumbers/PNa6ab2f33d0ffca5a3fa907a4ce302607.json",
+      |      "uri": "/2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx/IncomingPhoneNumbers/PNa6ab2f33d0ffca5a3fa907a4ce302607.json",
       |      "status": "in-use"
       |    }
       |  ],
@@ -263,7 +263,7 @@ final class IncomingPhoneNumberListTest extends TwilioClientTest {
       |      "address_sid": "ADdaea97e8e8cd170eed7e8f3f1691d34e",
       |      "identity_sid": null,
       |      "bundle_sid": null,
-      |      "uri": "/2010-04-01/Accounts/ACf6c9aa4f8756c258be45a6d2637cfa15/IncomingPhoneNumbers/PN8ac53dd1867205c550ee4d41a35c0896.json",
+      |      "uri": "/2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx/IncomingPhoneNumbers/PN8ac53dd1867205c550ee4d41a35c0896.json",
       |      "status": "in-use"
       |    }
       |  ],

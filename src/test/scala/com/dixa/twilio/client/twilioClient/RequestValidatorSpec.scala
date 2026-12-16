@@ -45,14 +45,14 @@ class RequestValidatorSpec extends AnyFlatSpec with Matchers with ScalaFutures {
     "AddOns"              -> """{"status":"successful","message":null,"code":null,"results":{}}""",
     "NumSegments"         -> "1",
     "MessageSid"          -> "SM4dc2350814fbae9b9f364ef2cb8112bd",
-    "AccountSid"          -> "ACf6c9aa4f8756c258be45a6d2637cfa15",
+    "AccountSid"          -> "ACexample3xxxxxxxxxxxxxxxxxxxxxxxx",
     "From"                -> "+34650753378",
     "ApiVersion"          -> "2010-04-01"
   )
 
   "RequestValidator" should "encrypt the full sms inbound request using the twilio auth token as signature " in {
     val authToken        = AuthToken.UnknownType("fakeToken")
-    val xTwilioSignature = XTwilioSignature("Q/7zRqLlBg4gVAKs1a6nU9J86ps=")
+    val xTwilioSignature = XTwilioSignature("Ysu4LiMpR3mE8DxZnQjY5OiMQc0=")
 
     val requestUrl =
       "https://example.com/v1/e7a04fc4-bba8-48a8-a92e-013606a188a6/sms"
@@ -75,7 +75,7 @@ class RequestValidatorSpec extends AnyFlatSpec with Matchers with ScalaFutures {
     // This signature is the one being expected for the provided url when the query parameter has been re encoded.
     // So it is basically the signature expected for this URL:
     // "https://example.com/v1/e7a04fc4-bba8-48a8-a92e-013606a188a6/sms?param1=that%3Ahas%3Achars%3Athat%3Awas%3Aoriginally%3Aencoded&param2=NoSpecialCharsHere#fragmentPart
-    val xTwilioSignature = XTwilioSignature("AnDR/MYzuZ2PHA35hzHbE67m9Hw=")
+    val xTwilioSignature = XTwilioSignature("hwKq12sEG755xuI1XFir1ePyeTs=")
 
     // provide an url where the correct url encoded %3A in the query params, has been replaced with the actual : that they represent.
     // URI abstraction layers will often print them like that, to make it more human readable, and as such, it's easy
@@ -93,7 +93,7 @@ class RequestValidatorSpec extends AnyFlatSpec with Matchers with ScalaFutures {
 
     val authToken = AuthToken.UnknownType("fakeToken")
     // This signature is the one being expected for the provided url as is. even though it has none encoded : chars in the query params.
-    val xTwilioSignature = XTwilioSignature("Q8jyUSoZNaFNwIRGTk7pb3G+Y3s=")
+    val xTwilioSignature = XTwilioSignature("l5yTXrQLORUfcvOGEmRCT9s6YiU=")
 
     val requestUrl =
       "https://example.com/v1/e7a04fc4-bba8-48a8-a92e-013606a188a6/sms?param1=that:has:chars:that:was:originally:encoded&param2=NoSpecialCharsHere#fragmentPart"
@@ -106,7 +106,7 @@ class RequestValidatorSpec extends AnyFlatSpec with Matchers with ScalaFutures {
     // corosponding to above test, but where the urls are encoded correctly from the start.
 
     val authToken        = AuthToken.UnknownType("fakeToken")
-    val xTwilioSignature = XTwilioSignature("AnDR/MYzuZ2PHA35hzHbE67m9Hw=")
+    val xTwilioSignature = XTwilioSignature("hwKq12sEG755xuI1XFir1ePyeTs=")
 
     val requestUrl =
       "https://example.com/v1/e7a04fc4-bba8-48a8-a92e-013606a188a6/sms?param1=that%3Ahas%3Achars%3Athat%3Awas%3Aoriginally%3Aencoded&param2=NoSpecialCharsHere#fragmentPart"
@@ -118,7 +118,7 @@ class RequestValidatorSpec extends AnyFlatSpec with Matchers with ScalaFutures {
   it should "return invalid request when invalid token is used" in {
     val authToken = AuthToken.UnknownType("invalidToken")
 
-    val xTwilioSignature = XTwilioSignature("Q/7zRqLlBg4gVAKs1a6nU9J86ps=")
+    val xTwilioSignature = XTwilioSignature("Ysu4LiMpR3mE8DxZnQjY5OiMQc0=")
     val requestUrl       =
       "https://example.com/v1/e7a04fc4-bba8-48a8-a92e-013606a188a6/sms"
     val validationSignature =

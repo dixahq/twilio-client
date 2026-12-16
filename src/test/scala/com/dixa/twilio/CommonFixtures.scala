@@ -30,7 +30,7 @@ object CommonFixtures {
       name = TwilioAccount.Name("CommonFixtures.Account.account1 friendly name"),
       sid = this.accountSid1,
       status = TwilioAccount.Status.Active,
-      ownerAccountSid = TwilioAccount.Sid.unsafe("AC5fc6c53ce58165d0712d4a56fa29e23a"),
+      ownerAccountSid = TwilioAccount.Sid.unsafe("ACexample7xxxxxxxxxxxxxxxxxxxxxxxx"),
       authToken = AuthToken.Primary("AVerySecretValueThatShouldBeXXXX"),
       accountType = TwilioAccount.Type.Full,
       timeCreated = Instant.from(
@@ -49,5 +49,5 @@ object CommonFixtures {
   }
 
   val accountSid1: TwilioAccount.Sid =
-    TwilioAccount.Sid.unsafe("ACf6c9aa4f2754c258aa45a6d2637cfa15")
+    TwilioAccount.Sid.unsafe("ACexample2xxxxxxxxxxxxxxxxxxxxxxxx")
 }

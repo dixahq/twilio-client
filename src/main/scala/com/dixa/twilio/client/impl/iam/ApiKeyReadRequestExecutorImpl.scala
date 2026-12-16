@@ -67,7 +67,7 @@ private[client] class ApiKeyReadRequestExecutorImpl()(
   //    "date_updated": "Wed, 04 Mar 2026 10:23:47 +0000",
   //    "flags": [ "restricted",  "rest_api", "signing" ],
   //    "friendly_name": "Tmp restricted test key",
-  //    "sid": "SK289dbe6204dba5182886ac31d93ffeef"
+  //    "sid": "SKexample1xxxxxxxxxxxxxxxxxxxxxxxx"
   //  }
   private case class KeyJsonRep(
       sid: String,

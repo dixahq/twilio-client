@@ -62,7 +62,7 @@ final class FetchAllConferencesForAccountsTest extends TwilioClientTest {
             .withBasicAuth("ACXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX", "testPassword")
             .withQueryParam("Status", WireMock.equalTo("in-progress"))
             .withQueryParam("Page", WireMock.equalTo("1"))
-            .withQueryParam("PageToken", WireMock.equalTo("PACFda6b2b3527379329c1394829dfb9768e"))
+            .withQueryParam("PageToken", WireMock.equalTo("PACexample8xxxxxxxxxxxxxxxxxxxxxxxxe"))
             .willReturn(
               WireMock
                 .aResponse()
@@ -484,10 +484,10 @@ private object FetchAllConferencesForAccountsTest {
       |    }
       |  ],
       |  "previous_page_uri": null,
-      |  "uri": "/2010-04-01/Accounts/ACf6c9aa4f8756c258be45a6d2637cfa15/Conferences.json?Status=in-progress&PageSize=20&Page=0",
+      |  "uri": "/2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx/Conferences.json?Status=in-progress&PageSize=20&Page=0",
       |  "page_size": 2,
       |  "start": 0,
-      |  "next_page_uri": "/2010-04-01/Accounts/ACXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX1/Conferences.json?Status=in-progress&PageSize=2&Page=1&PageToken=PACFda6b2b3527379329c1394829dfb9768e",
+      |  "next_page_uri": "/2010-04-01/Accounts/ACXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX1/Conferences.json?Status=in-progress&PageSize=2&Page=1&PageToken=PACexample8xxxxxxxxxxxxxxxxxxxxxxxxe",
       |  "page": 0
       |}
       |""".stripMargin
