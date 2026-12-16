@@ -85,7 +85,7 @@ final class FetchAccountTest extends TwilioClientTest {
       |  "auth_token": "AVerySecretValueThatShouldBeXXXX",
       |  "friendly_name": "CommonFixtures.Account.account1 friendly name",
       |  "owner_account_sid": "ACexample7xxxxxxxxxxxxxxxxxxxxxxxx",
-      |  "uri": "/2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx.json",
+      |  "uri": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx.json",
       |  "sid": "ACexample2xxxxxxxxxxxxxxxxxxxxxxxx",
       |  "date_created": "Mon, 26 Oct 2015 11:40:54 +0000",
       |  "type": "Full",
@@ -107,9 +107,9 @@ final class FetchAccountTest extends TwilioClientTest {
       |    "incoming_phone_numbers": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/IncomingPhoneNumbers.json",
       |    "queues": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Queues.json",
       |    "messages": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Messages.json",
-      |    "outgoing_caller_ids": "/2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx/OutgoingCallerIds.json",
-      |    "available_phone_numbers": "/2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx/AvailablePhoneNumbers.json",
-      |    "balance": "/2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx/Balance.json"
+      |    "outgoing_caller_ids": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/OutgoingCallerIds.json",
+      |    "available_phone_numbers": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/AvailablePhoneNumbers.json",
+      |    "balance": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Balance.json"
       |  }
       |}
       |""".stripMargin
