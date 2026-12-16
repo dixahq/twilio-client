@@ -178,7 +178,7 @@ final class CallFetchTest extends TwilioClientTest {
   private def twilioResponseQueueNotFound =
     """{
       |  "code": 20404,
-      |  "message": "The requested resource /2010-04-01/Accounts/ACf6c9aa4f8756c258be45a6d2637cfa15/Queues/QUXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.json was not found",
+      |  "message": "The requested resource /2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx/Queues/QUXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX.json was not found",
       |  "more_info": "https://www.twilio.com/docs/errors/20404",
       |  "status": 404
       |}

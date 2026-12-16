@@ -76,7 +76,7 @@ final class AccountUpdateTest extends TwilioClientTest {
                 .withStatus(404)
                 .withHeader("Content-Type", "application/json")
                 .withBody(
-                  """{"code": 20404, "message": "The requested resource /2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15.json was not found", "more_info": "https://www.twilio.com/docs/errors/20404", "status": 404}"""
+                  """{"code": 20404, "message": "The requested resource /2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx.json was not found", "more_info": "https://www.twilio.com/docs/errors/20404", "status": 404}"""
                 )
             )
         )
@@ -129,7 +129,7 @@ final class AccountUpdateTest extends TwilioClientTest {
     val wireMockBuilderExpectedTwilioRequest = WireMock
       .post(
         WireMock.urlPathEqualTo(
-          "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15.json"
+          "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx.json"
         )
       )
       .withHeader("Content-Type", equalTo("application/x-www-form-urlencoded"))
@@ -155,32 +155,32 @@ final class AccountUpdateTest extends TwilioClientTest {
       |  "date_updated": "Wed, 23 Feb 2022 17:13:40 +0000",
       |  "auth_token": "AVerySecretValueThatShouldBeXXXX",
       |  "friendly_name": "newFriendlyName",
-      |  "owner_account_sid": "AC5fc6c53ce58165d0712d4a56fa29e23a",
-      |  "uri": "/2010-04-01/Accounts/ACf6c9aa4f8756c258be45a6d2637cfa15.json",
-      |  "sid": "ACf6c9aa4f2754c258aa45a6d2637cfa15",
+      |  "owner_account_sid": "ACexample7xxxxxxxxxxxxxxxxxxxxxxxx",
+      |  "uri": "/2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx.json",
+      |  "sid": "ACexample2xxxxxxxxxxxxxxxxxxxxxxxx",
       |  "date_created": "Mon, 26 Oct 2015 11:40:54 +0000",
       |  "type": "Full",
       |  "subresource_uris": {
-      |    "addresses": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/Addresses.json",
-      |    "conferences": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/Conferences.json",
-      |    "signing_keys": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/SigningKeys.json",
-      |    "transcriptions": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/Transcriptions.json",
-      |    "connect_apps": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/ConnectApps.json",
-      |    "sip": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/SIP.json",
-      |    "authorized_connect_apps": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/AuthorizedConnectApps.json",
-      |    "usage": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/Usage.json",
-      |    "keys": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/Keys.json",
-      |    "applications": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/Applications.json",
-      |    "recordings": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/Recordings.json",
-      |    "short_codes": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/SMS/ShortCodes.json",
-      |    "calls": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/Calls.json",
-      |    "notifications": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/Notifications.json",
-      |    "incoming_phone_numbers": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/IncomingPhoneNumbers.json",
-      |    "queues": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/Queues.json",
-      |    "messages": "/2010-04-01/Accounts/ACf6c9aa4f2754c258aa45a6d2637cfa15/Messages.json",
-      |    "outgoing_caller_ids": "/2010-04-01/Accounts/ACf6c9aa4f8756c258be45a6d2637cfa15/OutgoingCallerIds.json",
-      |    "available_phone_numbers": "/2010-04-01/Accounts/ACf6c9aa4f8756c258be45a6d2637cfa15/AvailablePhoneNumbers.json",
-      |    "balance": "/2010-04-01/Accounts/ACf6c9aa4f8756c258be45a6d2637cfa15/Balance.json"
+      |    "addresses": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Addresses.json",
+      |    "conferences": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Conferences.json",
+      |    "signing_keys": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/SigningKeys.json",
+      |    "transcriptions": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Transcriptions.json",
+      |    "connect_apps": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/ConnectApps.json",
+      |    "sip": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/SIP.json",
+      |    "authorized_connect_apps": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/AuthorizedConnectApps.json",
+      |    "usage": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Usage.json",
+      |    "keys": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Keys.json",
+      |    "applications": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Applications.json",
+      |    "recordings": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Recordings.json",
+      |    "short_codes": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/SMS/ShortCodes.json",
+      |    "calls": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Calls.json",
+      |    "notifications": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Notifications.json",
+      |    "incoming_phone_numbers": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/IncomingPhoneNumbers.json",
+      |    "queues": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Queues.json",
+      |    "messages": "/2010-04-01/Accounts/ACexample2xxxxxxxxxxxxxxxxxxxxxxxx/Messages.json",
+      |    "outgoing_caller_ids": "/2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx/OutgoingCallerIds.json",
+      |    "available_phone_numbers": "/2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx/AvailablePhoneNumbers.json",
+      |    "balance": "/2010-04-01/Accounts/ACexample3xxxxxxxxxxxxxxxxxxxxxxxx/Balance.json"
       |  }
       |}
       |""".stripMargin
